@@ -1,0 +1,8 @@
+# Исходники фото — только для работы, в репозиторий не идут
+assets/src/
+
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+.vscode/
